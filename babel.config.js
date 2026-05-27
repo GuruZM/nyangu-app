@@ -6,8 +6,8 @@ module.exports = function (api) {
       "nativewind/babel",
     ],
     plugins: [
-      // Reanimated plugin MUST be listed last.
-      "react-native-reanimated/plugin",
+      // Worklets plugin MUST be listed last (replaces the old reanimated/plugin for v4+).
+      "react-native-worklets/plugin",
     ],
   };
 };
